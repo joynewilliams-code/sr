@@ -1,0 +1,35 @@
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{height:100%;background:#06205f;overflow:hidden}
+body{font-family:Outfit,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+.stage{position:absolute;left:50%;top:50%;width:1672px;height:941px;transform-origin:0 0;overflow:hidden;background:#06205f;color:#fff}
+.plate{position:absolute;inset:0;width:100%;height:100%;display:block}
+.abs{position:absolute;display:block}
+.px{position:absolute}
+img.abs{height:auto}
+.t{white-space:nowrap;line-height:1;text-decoration:none;color:#fff}
+.sans{font-family:Outfit,"Helvetica Neue",Arial,sans-serif;font-weight:400}
+.nav{font-weight:400}
+.eyebrow{font-weight:400}
+.h1{font-weight:300}
+.para{font-weight:300;color:rgba(255,255,255,.92)}
+.flab{font-weight:500}
+.stx{font-weight:400}
+.mask{display:block;overflow:hidden;padding:.12em .05em}
+.inner{display:block}
+.inner.grad{width:max-content;background:linear-gradient(90deg,#12e4ee 0%,#37e8cf 45%,#9af27f 100%);-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent}
+.chev{position:absolute;width:10px;height:6px;fill:none;stroke:#fff;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.burger i{position:absolute;left:0;right:0;height:1.5px;background:#fff;display:block}
+.pill,.pillw{position:absolute;display:block;border-radius:999px;text-decoration:none}
+.pill{border:1.5px solid rgba(255,255,255,.9)}
+.pillw{background:#fff}
+.pill .abs,.pillw .abs{position:absolute}
+.pt{font-weight:400}
+.pillw .t{color:#07235f}
+.arrow{position:absolute;width:18px;height:12px;fill:none;stroke:#fff;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.arrow.dk{stroke:#07235f}
+.circ{position:absolute;display:block;border:1.5px solid rgba(255,255,255,.85);border-radius:50%;text-decoration:none;overflow:hidden}
+.circ svg{position:absolute;left:17px;top:15px;width:14px;height:18px;fill:none;stroke:#fff;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round;animation:bob 1.6s ease-in-out infinite}
+@keyframes bob{0%,100%{transform:translateY(-3px);opacity:.55}50%{transform:translateY(4px);opacity:1}}
+html.js [data-a]{opacity:0}
+html.js [data-a="t"]{opacity:1}
+@media (prefers-reduced-motion:reduce){html.js [data-a]{opacity:1}}
